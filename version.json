@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "3.13",
-  "notes": "Mandatory login, first-run walkthrough, admin can suspend/block users, Firebase key fix.",
-  "notesBn": "বাধ্যতামূলক লগ-ইন, প্রথমবারের পরিচিতি, অ্যাডমিন থেকে ইউজার সাসপেন্ড/ব্লক, Firebase কী ঠিক করা হয়েছে।",
+  "versionCode": 26,
+  "versionName": "3.14",
+  "notes": "Added 6 sound effects: app open, tab click, settings click, walkthrough Next, walkthrough finish (before Get Started), and sign-in success.",
+  "notesBn": "৬টি সাউন্ড ইফেক্ট যোগ করা হয়েছে: অ্যাপ খোলা, ট্যাব ক্লিক, সেটিংস ক্লিক, ওয়াকথ্রু Next, ওয়াকথ্রু শেষ (Get Started-এর আগে), এবং সাইন-ইন সফল হওয়া।",
   "apkUrl": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
-  "sha256": "c525cad31c8e25f8436d847cc3ba1d94f4f03542b73b5fda742aaea616d2e219"
+  "sha256": "190cdf9908845e165e0ac95560b88b5c37cd19de7e8634074a95cc3458849b4e"
 }
