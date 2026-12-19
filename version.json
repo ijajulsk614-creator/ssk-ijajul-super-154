@@ -1,0 +1,8 @@
+{
+  "versionCode": 25,
+  "versionName": "3.13",
+  "notes": "Mandatory login, first-run walkthrough, admin can suspend/block users, Firebase key fix.",
+  "notesBn": "বাধ্যতামূলক লগ-ইন, প্রথমবারের পরিচিতি, অ্যাডমিন থেকে ইউজার সাসপেন্ড/ব্লক, Firebase কী ঠিক করা হয়েছে।",
+  "apkUrl": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
+  "sha256": "c525cad31c8e25f8436d847cc3ba1d94f4f03542b73b5fda742aaea616d2e219"
+}
