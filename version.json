@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "3.17",
-  "notes": "Added Cash Reader audio: a scan sound when an Indian Rupee note is detected, and the matching recorded voice for 10/20/50/100/200/500 rupee notes.",
-  "notesBn": "Cash Reader-এ অডিও যোগ হয়েছে: ভারতীয় রুপির নোট শনাক্ত হলে একটি স্ক্যান শব্দ, আর ১০/২০/৫০/১০০/২০০/৫০০ টাকার নোটের জন্য নিজস্ব রেকর্ড করা কণ্ঠ।",
+  "versionCode": 31,
+  "versionName": "3.19",
+  "notes": "Added an Audio Editor to the Record Folder: cut/trim, volume up/down, echo and reverb, with one-step undo and save as a new file (original stays untouched).",
+  "notesBn": "রেকর্ড ফোল্ডারে অডিও এডিটর যোগ করা হয়েছে: কাটা/ছাঁটা, ভলিউম বাড়ানো/কমানো, ইকো ও রিভার্ব — এক ধাপ পূর্বাবস্থায় ফেরানো (Undo) সহ, এবং নতুন ফাইলে সেভ (মূল ফাইল অক্ষত থাকে)।",
   "apkUrl": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
-  "sha256": "aaeff5e51b96498428104f8814fe01097a8c532480c5b49f8d3f54064159f9e6"
+  "sha256": "fe9076aa05d22aaa9ea3d5f53be34718c49baeed42c7f69f340083c71a2029f9"
 }
