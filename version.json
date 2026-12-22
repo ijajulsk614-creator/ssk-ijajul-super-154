@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "3.21",
-  "notes": "Audio Editor: real pitch-correcting Auto-Tune (normal and heavy) that detects the pitch at each moment and pulls it to the nearest musical note, plus separate plain Raise/Lower pitch buttons.",
-  "notesBn": "অডিও এডিটর: প্রকৃত পিচ-সংশোধনকারী অটো-টিউন (স্বাভাবিক ও জোরালো) যোগ হয়েছে, যা প্রতি মুহূর্তের সুর শনাক্ত করে কাছের ঠিক নোটে টেনে আনে, আর আলাদা সাধারণ পিচ বাড়ান/কমান বাটন।",
+  "versionCode": 34,
+  "versionName": "3.22",
+  "notes": "Merged the separate Dialer tab into the Call tab: the keypad, Dial from contacts, and Recent calls now live under Call, alongside the existing internet video/audio call. There is no separate Dialer tab anymore.",
+  "notesBn": "আলাদা ডায়ালার ট্যাব তুলে দিয়ে কল ট্যাবের ভেতরেই বসানো হয়েছে: কিপ্যাড, কন্টাক্ট থেকে ডায়াল আর সাম্প্রতিক কল এখন কল ট্যাবে, আগের ইন্টারনেট ভিডিও/অডিও কলের পাশে। আলাদা ডায়ালার ট্যাব আর নেই।",
   "apkUrl": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
-  "sha256": "5a18a8297351ac80abf09931b6f082f17da9d9708cff3b3e265d744d1fddf196"
+  "sha256": "f756617dc2cd2710abcf4a0e374ef93d74b41603a024ecf474655a848e6474e4"
 }
