@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "3.19",
-  "notes": "Added an Audio Editor to the Record Folder: cut/trim, volume up/down, echo and reverb, with one-step undo and save as a new file (original stays untouched).",
-  "notesBn": "রেকর্ড ফোল্ডারে অডিও এডিটর যোগ করা হয়েছে: কাটা/ছাঁটা, ভলিউম বাড়ানো/কমানো, ইকো ও রিভার্ব — এক ধাপ পূর্বাবস্থায় ফেরানো (Undo) সহ, এবং নতুন ফাইলে সেভ (মূল ফাইল অক্ষত থাকে)।",
+  "versionCode": 33,
+  "versionName": "3.21",
+  "notes": "Audio Editor: real pitch-correcting Auto-Tune (normal and heavy) that detects the pitch at each moment and pulls it to the nearest musical note, plus separate plain Raise/Lower pitch buttons.",
+  "notesBn": "অডিও এডিটর: প্রকৃত পিচ-সংশোধনকারী অটো-টিউন (স্বাভাবিক ও জোরালো) যোগ হয়েছে, যা প্রতি মুহূর্তের সুর শনাক্ত করে কাছের ঠিক নোটে টেনে আনে, আর আলাদা সাধারণ পিচ বাড়ান/কমান বাটন।",
   "apkUrl": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
-  "sha256": "fe9076aa05d22aaa9ea3d5f53be34718c49baeed42c7f69f340083c71a2029f9"
+  "sha256": "5a18a8297351ac80abf09931b6f082f17da9d9708cff3b3e265d744d1fddf196"
 }
