@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "3.24",
+  "versionCode": 38,
+  "versionName": "3.26",
   "apkUrl": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
-  "sha256": "0c1c6ab67fe393fe62b34c72fef2ffe93e9cbaeea48987d79dd34575865b60e0",
-  "notes": "Added sound effects: tab-click sounds for Gemini/Text/Record/Phone/Assistant tabs, dial-pad digit press sound, app-open sound, camera-exit sound, and speed/pitch/volume adjust sound.",
-  "notesBn": "নতুন সাউন্ড ইফেক্ট যোগ হয়েছে: জেমিনি/টেক্সট/রেকর্ড/ফোন/অ্যাসিস্ট্যান্ট ট্যাবে ক্লিকের সাউন্ড, ডায়াল-প্যাডে নাম্বার চাপার সাউন্ড, অ্যাপ চালু হওয়ার সাউন্ড, ক্যামেরা বন্ধ করার সাউন্ড, এবং স্পিড/পিচ/ভলিউম বাড়ানো-কমানোর সাউন্ড।"
+  "sha256": "1f9f85cdf1f177ebd50f3d8f09dadf3c965c82fc3e666bae95b6cc1e93ee6920",
+  "notes": "NoorText now shares the app's existing Firebase project and database (no separate account/database needed).",
+  "notesBn": "NoorText এখন অ্যাপের আগের Firebase প্রজেক্ট ও ডাটাবেসই ব্যবহার করবে, আলাদা কোনো অ্যাকাউন্ট/ডাটাবেস লাগবে না।"
 }
