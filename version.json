@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "3.22",
-  "notes": "Merged the separate Dialer tab into the Call tab: the keypad, Dial from contacts, and Recent calls now live under Call, alongside the existing internet video/audio call. There is no separate Dialer tab anymore.",
-  "notesBn": "আলাদা ডায়ালার ট্যাব তুলে দিয়ে কল ট্যাবের ভেতরেই বসানো হয়েছে: কিপ্যাড, কন্টাক্ট থেকে ডায়াল আর সাম্প্রতিক কল এখন কল ট্যাবে, আগের ইন্টারনেট ভিডিও/অডিও কলের পাশে। আলাদা ডায়ালার ট্যাব আর নেই।",
+  "versionCode": 36,
+  "versionName": "3.24",
   "apkUrl": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
-  "sha256": "f756617dc2cd2710abcf4a0e374ef93d74b41603a024ecf474655a848e6474e4"
+  "sha256": "0c1c6ab67fe393fe62b34c72fef2ffe93e9cbaeea48987d79dd34575865b60e0",
+  "notes": "Added sound effects: tab-click sounds for Gemini/Text/Record/Phone/Assistant tabs, dial-pad digit press sound, app-open sound, camera-exit sound, and speed/pitch/volume adjust sound.",
+  "notesBn": "নতুন সাউন্ড ইফেক্ট যোগ হয়েছে: জেমিনি/টেক্সট/রেকর্ড/ফোন/অ্যাসিস্ট্যান্ট ট্যাবে ক্লিকের সাউন্ড, ডায়াল-প্যাডে নাম্বার চাপার সাউন্ড, অ্যাপ চালু হওয়ার সাউন্ড, ক্যামেরা বন্ধ করার সাউন্ড, এবং স্পিড/পিচ/ভলিউম বাড়ানো-কমানোর সাউন্ড।"
 }
