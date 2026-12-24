@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "3.26",
+  "versionCode": 39,
+  "versionName": "3.27",
   "apkUrl": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
-  "sha256": "1f9f85cdf1f177ebd50f3d8f09dadf3c965c82fc3e666bae95b6cc1e93ee6920",
-  "notes": "NoorText now shares the app's existing Firebase project and database (no separate account/database needed).",
-  "notesBn": "NoorText এখন অ্যাপের আগের Firebase প্রজেক্ট ও ডাটাবেসই ব্যবহার করবে, আলাদা কোনো অ্যাকাউন্ট/ডাটাবেস লাগবে না।"
+  "sha256": "d87f3bd1df77eab3354b3e94063b1a6b4f009f6764a6f13014f2e3cd677c22f4",
+  "notes": "Fixed NoorText showing a blank page: it now runs through a tiny local server inside the app instead of loading files directly, which was blocking its script from running.",
+  "notesBn": "NoorText-এ খালি সাদা পাতা দেখানোর সমস্যাটা ঠিক করা হয়েছে — এখন এটা অ্যাপের ভেতরের একটা ছোট্ট লোকাল সার্ভার দিয়ে চলবে, যার ফলে স্ক্রিপ্ট ঠিকমতো চলবে।"
 }
