@@ -1,8 +1,8 @@
 {
-  "code": 45,
-  "name": "3.33",
-  "apk": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
-  "sha": "dea2ad7184ebdfa9a46979d5bc9fe068b872f2baaf70eb6620cf9a2b9da01f04",
+  "versionCode": 45,
+  "versionName": "3.33",
+  "apkUrl": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
+  "sha256": "dea2ad7184ebdfa9a46979d5bc9fe068b872f2baaf70eb6620cf9a2b9da01f04",
   "notes": "The admin's Update URL now syncs through Firestore, so every phone can automatically see the address the admin publishes, not just the admin's own phone.",
   "notesBn": "এখন অ্যাডমিনের সেভ করা আপডেট ঠিকানা Firestore এর মাধ্যমে সব ফোনে নিজে থেকে পৌঁছে যায়, শুধু অ্যাডমিনের ফোনে নয়।"
 }
