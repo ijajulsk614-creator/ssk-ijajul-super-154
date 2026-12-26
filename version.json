@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "3.30",
-  "sha256": "969145d7c7d5d420c0484512211461429dd12f96c9f7bdbf227a8b18218b6e00",
-  "apkUrl": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
-  "notes": "Removed the separate NoorText web admin panel. The native 'Post to NoorText' screen is now the only admin interface, and it can also review, approve, or reject posts the public submits anonymously. Added an anonymous public 'Create Post' flow in NoorText for anyone to submit text for admin review.",
-  "notesBn": "NoorText-এর আলাদা ওয়েব অ্যাডমিন প্যানেল সরিয়ে দেওয়া হয়েছে। এখন শুধু অ্যাপের ভিতরের নেটিভ 'NoorText-এ লেখা পোস্ট করুন' স্ক্রিনই একমাত্র অ্যাডমিন প্যানেল, এবং সেখান থেকেই সাধারণ মানুষের পাঠানো বেনামী (Anonymous) পোস্ট পর্যালোচনা, অনুমোদন বা বাতিল করা যাবে। NoorText-এ এখন যে কেউ সাইন আপ ছাড়াই বেনামে লেখা পোস্ট করতে পারবে, যা অ্যাডমিনের অনুমোদনের পর সবাই দেখতে পাবে।"
+  "code": 45,
+  "name": "3.33",
+  "apk": "https://raw.githubusercontent.com/ijajulsk614-creator/ssk-ijajul-super-154/main/app-release.apk",
+  "sha": "dea2ad7184ebdfa9a46979d5bc9fe068b872f2baaf70eb6620cf9a2b9da01f04",
+  "notes": "The admin's Update URL now syncs through Firestore, so every phone can automatically see the address the admin publishes, not just the admin's own phone.",
+  "notesBn": "এখন অ্যাডমিনের সেভ করা আপডেট ঠিকানা Firestore এর মাধ্যমে সব ফোনে নিজে থেকে পৌঁছে যায়, শুধু অ্যাডমিনের ফোনে নয়।"
 }
